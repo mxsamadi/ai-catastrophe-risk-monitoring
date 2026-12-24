@@ -90,7 +90,7 @@ st.line_chart(chart_data)
 
 st.subheader("Risk Monitoring and Driver Analysis")
 
-if latest["calc_alert"]:
+if latest["alert"]:
     st.warning("Active CAT risk alert")
 else:
     st.success("No active CAT risk alert")
@@ -99,17 +99,17 @@ col1, col2, col3 = st.columns(3)
 
 col1.metric(
     "YoY CAT Load Change",
-    f"{latest['calc_change_pp']:.2f} pp"
+    f"{latest['change_pp']:.2f} pp"
 )
 
 col2.metric(
     "Risk Effect",
-    f"{latest['calc_risk_effect_pp']:.2f} pp"
+    f"{latest['risk_effect_pp']:.2f} pp"
 )
 
 col3.metric(
     "Pricing Effect",
-    f"{latest['calc_pricing_effect_pp']:.2f} pp"
+    f"{latest['pricing_effect_pp']:.2f} pp"
 )
 
 st.subheader("Optimization Scenario")
