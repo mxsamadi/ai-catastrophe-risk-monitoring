@@ -88,7 +88,7 @@ chart_data = pd.concat(
 
 st.line_chart(chart_data)
 
-st.subheader("Risk Monitoring and Driver Analysis")
+st.subheader("Risk Monitoring and Attribution Analysis")
 
 if latest["alert"]:
     st.warning("Active CAT risk alert")
@@ -136,6 +136,11 @@ if opt["status"] == "Optimal":
         "CAT AAL Reduction",
         f"{opt['risk_reduction']:.2%}"
     )
+
+    st.caption(
+    "Risk and pricing effects quantify mathematical contributions "
+    "to CAT load changes and do not establish causation."
+)
 
     col4.metric(
         "Optimized CAT Load",
@@ -201,6 +206,10 @@ if st.button("Analyze Risk"):
         - Distinguish forecasts from historical results.
         - Treat optimization results as hypothetical scenarios.
         - Highlight relevant limitations.
+        - Distinguish mathematical attribution from causation.
+        - Explain risk and pricing effects as mathematical contributions.
+        - Do not infer underlying causes without supporting evidence.
+        - Clearly identify potential causes as hypotheses requiring further investigation.
         """
 
         with st.spinner("Analyzing CAT risk..."):

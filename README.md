@@ -2,7 +2,9 @@
 
 ## Live Demo
 
-[Launch AI-Powered CAT Risk Monitoring Dashboard] https://ai-catastrophe-risk-monitoring.streamlit.app/
+## Live Demo
+
+[Launch AI-Powered CAT Risk Monitoring Dashboard](https://ai-catastrophe-risk-monitoring.streamlit.app/)
 
 ## Project Overview
 
@@ -14,7 +16,7 @@ The system integrates statistical analysis, predictive modeling, mathematical op
 
 - Monitor catastrophe risk across geographic regions.
 - Detect unusual increases in CAT load.
-- Identify risk and pricing drivers of deterioration.
+- Quantify risk and pricing contributions to CAT load deterioration.
 - Forecast future catastrophe risk trends.
 - Evaluate premium adjustment and risk mitigation scenarios.
 - Generate AI-powered risk assessments and management insights.
@@ -47,12 +49,15 @@ Analyze historical catastrophe risk trends, geographic concentration, premium ad
 
 Identify deteriorating risk using rolling Z-scores and year-over-year CAT load changes.
 
-### 3. Risk Driver Analysis
+### 3. Risk and Pricing Attribution Analysis
 
-Decompose CAT load deterioration into two components:
+Decompose changes in CAT load into two components:
 
-- Risk effect: changes in catastrophe loss cost rates.
-- Pricing effect: changes in average premium rates.
+- Risk effect: contribution from changes in catastrophe loss cost rates.
+- Pricing effect: contribution from changes in average premium rates.
+
+This mathematical decomposition quantifies the contribution
+of each component without establishing causation.
 
 ### 4. Time-Series Forecasting
 
@@ -85,7 +90,7 @@ A Streamlit dashboard provides:
 Based on the synthetic dataset:
 
 - Florida exhibits the most significant CAT load deterioration.
-- Increasing catastrophe loss cost rates are the primary driver of Florida's deterioration.
+- The mathematical decomposition attributes most of Florida's CAT load deterioration to increasing catastrophe loss cost rates.
 - Florida's CAT load is projected to reach approximately 59% by December 2026 under a linear trend continuation assumption.
 - An illustrative optimization scenario demonstrates how premium adjustments and CAT AAL reductions could achieve a target CAT load of 45%.
 
@@ -128,6 +133,8 @@ This project is a proof of concept using synthetic insurance data. Forecasts ass
 The dashboard uses exported analytical results. Updated data requires rerunning the analytical notebook.
 
 The system supports risk management decisions but does not replace commercial catastrophe models, actuarial judgment, or underwriting expertise.
+
+Risk and pricing attribution is mathematical rather than causal. Identifying underlying causes requires more granular data and further investigation.
 
 ## Author
 
